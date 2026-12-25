@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="ingredients">
+        <item>Мука — 2 стакана</item>
+        <item>Молоко — 1 стакан</item>
+        <item>Яйца — 2 шт.</item>
+        <item>Сахар — 2 ст. ложки</item>
+        <item>Соль — 1 щепотка</item>
+        <item>Растительное масло — 2 ст. ложки</item>
+    </string-array>
+</resources>
