@@ -20,7 +20,15 @@ public class OrangeFragment extends Fragment {
     public View onCreateView(@NonNull LayoutInflater inflater,
                              @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
+        View view = inflater.inflate(R.layout.fragment_orange, container, false);
 
-        return inflater.inflate(R.layout.fragment_orange, container, false);
+        view.findViewById(R.id.button_next).setOnClickListener(v ->
+                getParentFragmentManager()
+                        .beginTransaction()
+                        .replace(R.id.fragment_container, new BananaFragment())
+                        .addToBackStack(null)
+                        .commit());
+
+        return view;
     }
 }

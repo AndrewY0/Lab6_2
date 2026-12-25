@@ -6,6 +6,12 @@
     <string name="orange">Апельсин</string>
     <string name="orange_caption">Для соков</string>
     <string name="orange_photo_description">Фотография апельсина</string>
+    <string name="banana">Банан</string>
+    <string name="banana_photo_description">Фотография банана</string>
+    <string name="lemon">Лимон</string>
+    <string name="lemon_caption">Описание</string>
+    <string name="lemon_photo_description">Фотография лимона</string>
+    <string name="next">Далее</string>
     <string name="stub_title">Заглушка</string>
     <string name="stub_hint">Экран-заглушка</string>
 </resources>
