@@ -5,15 +5,16 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
+import android.widget.Button;
 import android.widget.ListView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
 import androidx.fragment.app.Fragment;
 
-public class StubFragment extends Fragment {
+public class IngredientsFragment extends Fragment {
 
-    public StubFragment() {
+    public IngredientsFragment() {
         super();
     }
 
@@ -22,7 +23,7 @@ public class StubFragment extends Fragment {
     public View onCreateView(@NonNull LayoutInflater inflater,
                              @Nullable ViewGroup container,
                              @Nullable Bundle savedInstanceState) {
-        return inflater.inflate(R.layout.fragment_stub, container, false);
+        return inflater.inflate(R.layout.fragment_ingredients, container, false);
     }
 
     @Override
@@ -36,5 +37,14 @@ public class StubFragment extends Fragment {
                 android.R.layout.simple_list_item_1,
                 items
         ));
+
+        Button buttonNext = view.findViewById(R.id.button_next);
+        buttonNext.setOnClickListener(v ->
+                getParentFragmentManager()
+                        .beginTransaction()
+                        .replace(R.id.fragment_container, new PreparationFragment())
+                        .addToBackStack(null)
+                        .commit()
+        );
     }
 }
