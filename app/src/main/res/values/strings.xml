@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Lab6_2</string>
+    <string name="tab_orange">А</string>
+    <string name="tab_stub">К</string>
+    <string name="orange">Апельсин</string>
+    <string name="orange_caption">Для соков</string>
+    <string name="orange_photo_description">Фотография апельсина</string>
+    <string name="stub_title">Заглушка</string>
+    <string name="stub_hint">Экран-заглушка</string>
+</resources>
