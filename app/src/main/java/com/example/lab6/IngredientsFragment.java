@@ -5,6 +5,7 @@ import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.widget.ArrayAdapter;
+import android.widget.Button;
 import android.widget.ListView;
 
 import androidx.annotation.NonNull;
@@ -36,5 +37,14 @@ public class IngredientsFragment extends Fragment {
                 android.R.layout.simple_list_item_1,
                 items
         ));
+
+        Button buttonNext = view.findViewById(R.id.button_next);
+        buttonNext.setOnClickListener(v ->
+                getParentFragmentManager()
+                        .beginTransaction()
+                        .replace(R.id.fragment_container, new PreparationFragment())
+                        .addToBackStack(null)
+                        .commit()
+        );
     }
 }

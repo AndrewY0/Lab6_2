@@ -8,4 +8,21 @@
         <item>Соль — 1 щепотка</item>
         <item>Растительное масло — 2 ст. ложки</item>
     </string-array>
+
+    <string-array name="preparation">
+        <item>Просейте муку в глубокую миску.</item>
+        <item>Добавьте яйца, молоко, сахар и соль.</item>
+        <item>Тщательно перемешайте тесто венчиком.</item>
+        <item>Разогрейте сковороду с растительным маслом.</item>
+        <item>Выпекайте блины по 1–2 минуты с каждой стороны.</item>
+    </string-array>
+
+    <string-array name="equipment">
+        <item>Глубокая миска</item>
+        <item>Венчик</item>
+        <item>Мерный стакан</item>
+        <item>Сковорода</item>
+        <item>Лопатка</item>
+        <item>Плита</item>
+    </string-array>
 </resources>

@@ -6,4 +6,9 @@
     <string name="orange">Апельсин</string>
     <string name="orange_caption">Для соков</string>
     <string name="orange_photo_description">Фотография апельсина</string>
+    <string name="ingredients_title">Ингредиенты</string>
+    <string name="preparation_title">Приготовление</string>
+    <string name="equipment_title">Оборудование</string>
+    <string name="button_to_preparation">Перейти к приготовлению</string>
+    <string name="button_to_equipment">Перейти к оборудованию</string>
 </resources>
