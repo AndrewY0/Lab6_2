@@ -32,8 +32,8 @@ public class MainActivity extends AppCompatActivity {
                 openOrangeFragment();
                 return true;
             }
-            if (item.getItemId() == R.id.nav_stub) {
-                openStubFragment();
+            if (item.getItemId() == R.id.nav_ingredients) {
+                openIngredientsFragment();
                 return true;
             }
             return false;
@@ -65,10 +65,10 @@ public class MainActivity extends AppCompatActivity {
                 .commit();
     }
 
-    private void openStubFragment() {
+    private void openIngredientsFragment() {
         getSupportFragmentManager()
                 .beginTransaction()
-                .replace(R.id.fragment_container, new StubFragment())
+                .replace(R.id.fragment_container, new IngredientsFragment())
                 .commit();
     }
 }
